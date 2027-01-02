@@ -5,18 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/satellite.cloudyi.xyz.ico",
     "slug": "satellite-api",
     "status": "down",
-    "uptime": "20.05%",
+    "uptime": "20.02%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
-    "time": 11368,
-    "timeDay": 19438,
-    "timeWeek": 19520,
-    "timeMonth": 19584,
-    "timeYear": 10192,
+    "time": 11367,
+    "timeDay": 19537,
+    "timeWeek": 19528,
+    "timeMonth": 19588,
+    "timeYear": 10191,
     "dailyMinutesDown": {
-      "2027-01-01": 388,
+      "2027-01-02": 350,
+      "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -379,8 +380,7 @@
       "2026-01-06": 1440,
       "2026-01-05": 1440,
       "2026-01-04": 1440,
-      "2026-01-03": 1440,
-      "2026-01-02": 1440
+      "2026-01-03": 1440
     }
   }
 ]
